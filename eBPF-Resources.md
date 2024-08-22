@@ -1,0 +1,3 @@
+Presentation about BPF verifier: Peeking into the BPF verifier
+This is a classic presentation to get you started with learning about internals of verifier. This presentation also contains important resources from which you can explore further. [the talk](https://www.youtube.com/watch?v=T4QAWIHb9ZU)
+https://docs.google.com/presentation/d/1abYBW7L8kAupgG9YkFPRGayZSXm9hGv_Dvp7ADBkfyg/edit#slide=id.gf48c875bae_0_376
