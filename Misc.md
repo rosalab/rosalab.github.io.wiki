@@ -5,5 +5,5 @@ Dan: Keshav is well-known in the networking community and, while your own person
 * Presentation shared by Shaddi Hassan in the class
 https://sosp19.rcs.uwaterloo.ca/diversity/slides/rebecca.pdf
 
-* Mothy's advice about writing reviews;
+* Mothy's advice about writing reviews
 https://people.inf.ethz.ch/troscoe/pubs/review-writing.pdf
